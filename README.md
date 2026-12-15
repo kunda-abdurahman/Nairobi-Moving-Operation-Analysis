@@ -70,17 +70,6 @@ The workbook `nairobi_moving_operations_dataset.xlsx` covers January 2024 to Nov
 | 118 completed jobs dated after 15 December 2026 | Kept; headline results unchanged without them |
 
 
-## Reproducing the analysis
-
-**Requirements:** Python 3.10 or later with `pandas`, `numpy`, `openpyxl`, `plotly`, `matplotlib`, `seaborn` and `jupyter`.
-
-```bash
-pip install pandas numpy openpyxl plotly matplotlib seaborn jupyter
-cd notebooks
-jupyter notebook
-```
-
-Run the notebooks in order: 01, 02, then 03. Notebook 02 writes the cleaned workbook that notebook 03 reads.
 
 **Known cleaning gaps to fix before final submission**
 
@@ -103,6 +92,4 @@ Run the notebooks in order: 01, 02, then 03. Notebook 02 writes the cleaned work
 | Analytical report | Complete |
 | Short presentation | Complete (7 slides) |
 
-## Acknowledgements
 
-Prepared for the AReL Data Science Capstone, Action for Refugee Life, Kakuma Refugee Camp, Kenya. Contact: office@refugeelife.org
